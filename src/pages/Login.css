@@ -1,0 +1,33 @@
+.login-container {
+    max-width: 450px;
+    margin: 4rem auto;
+    padding: 3rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.login-header h2 {
+    color: var(--mfm-purple-dark);
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.error-message {
+    background-color: rgba(239, 68, 68, 0.1);
+    color: #DC2626;
+    padding: 0.75rem;
+    border-radius: var(--radius-md);
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    text-align: center;
+    border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.w-full {
+    width: 100%;
+}
